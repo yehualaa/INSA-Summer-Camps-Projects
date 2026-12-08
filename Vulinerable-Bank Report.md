@@ -1,6 +1,6 @@
 # 🛡️ Vulnerability Assessment Report: Vuln-Bank
 
-**Program:** Information Network Security Administration (INSA) — CTC CS Advanced (Assignment 01)  
+**Program:** Information Network Security Administration (INSA) — CTC CS Advanced   
 **Author:** Yehualeshet Temesgen  
 **Target Application:** Vuln-Bank (`http://localhost:5000` / `https://vulnbank.org`)  
 **Tools Used:** Burp Suite (Proxy, Intruder, Repeater), SQLMap, `jwt_tool.py`
